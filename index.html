@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Para Ale ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(to right, #ff9a9e, #fecfef);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+            flex-direction: column;
+            }
+
+            .container {
+                max-width: 600px;        
+                width: 90%;
+                padding: 40px;
+                text-align: center;     
+                background: rgba(255, 255, 255, 0.2); 
+                border-radius: 25px;
+                box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+                margin: 20px;
+}
+
+
+            h1 {
+            color: rgb(58, 4, 4);
+            font-size: 40px;
+            margin-bottom: 20px;
+            }
+
+            p {
+                font-size: 20px;
+                line-height: 1.5;
+                text-align: justify;
+                text-justify: inter-word;
+                margin-bottom: 30px;
+}
+
+            button {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 12px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+
+
+        button:hover {
+            background-color: #ff1e4d;
+            transform: scale(1.05);
+        }
+
+        .grow-image {
+            position: fixed;       
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            width: 300px;
+            height: 300px;
+            opacity: 0;
+            transition: transform 2s ease-out, opacity 2s ease-out;
+            z-index: 9999;
+}
+.grow-image.show {
+    transform: translate(-50%, -50%) scale(2);
+    opacity: 1;
+}
+
+    </style>
+ </head>
+ 
+ 
+    <body style="background-color:pink;">
+    <div class="container">
+        <h1 style="color:darkred;">Happy Valentines Day mi amor !!</h1>
+        <p style="font-size:20px;">When I met you I had no idea how madly in <b>love</b> with you I would become. You have made my life so much more worth living in just a few months! I will never be able to thank you enough for that. You are so sweet, smart, funny and handsome and I will love you til the end of time. Thank you for all the beautiful memories, this is the most secure, loving and comforting relationship I could have ever wished for. <i> No necesito grandes palabras para decirte lo que siento. <b>Te amo con todo mi corazón.</b></i> </p>
+        <button id="showImageBtn">press for a surprise💕</button>
+    </div>
+
+    <img id="loveImage" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTQ3cml2YW11czhjY2w3ZzJqd2pjMnFkcnI3aG00dWNqenUyZXM2cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Zl7u48zLVFgLpRwq6f/giphy.gif" class="grow-image" alt="rose">
+    <audio id="valentineMusic" src="valentines.mp3.mp3" preload="auto"></audio>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    const btn = document.getElementById('showImageBtn');
+    const img = document.getElementById('loveImage');
+    const music = document.getElementById('valentineMusic');
+
+    btn.addEventListener('click', function() {
+        img.classList.add('show'); 
+        music.play();
+    });
+});
+</script>
+
+        
+
+
+    </body>
+</html>
